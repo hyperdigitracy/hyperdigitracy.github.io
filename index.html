@@ -1,10 +1,431 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta http-equiv="refresh" content="0; url=https://gauravsar27089-create.github.io/" />
-    <title>Hyperdigitracy</title>
-  </head>
-  <body>
-    <p>Redirecting to <a href="https://gauravsar27089-create.github.io/">Hyperdigitracy</a>...</p>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hyperdigitracy — Practical AI &amp; Digital Public Services</title>
+  <meta name="description" content="Hyperdigitracy builds practical AI desktop tools and accessible digital public services — creators of Swamiraj AI and Digital Seva Services." />
+  <link rel="icon" type="image/png" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjc261eZw8WU2yvdyf4pITLxMq64YG_t2b4qd5gNh6TH1r6i7c5K20tJIszVqP0MUA8h5oy5734yjKA-iuYyubvmJ-aiNImS0n6sah4OZx9-CumX27LYFLqKWYK-Gl4w_GJVIHlSA5Od_M4VW4C5ExZETVvtE_223eOXKS5tiEu0nKJ79X7-weSbEwI_dM/s600/Copy%20of%20H.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Hyperdigitracy",
+    "url": "https://hyperdigitracy.github.io/",
+    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjc261eZw8WU2yvdyf4pITLxMq64YG_t2b4qd5gNh6TH1r6i7c5K20tJIszVqP0MUA8h5oy5734yjKA-iuYyubvmJ-aiNImS0n6sah4OZx9-CumX27LYFLqKWYK-Gl4w_GJVIHlSA5Od_M4VW4C5ExZETVvtE_223eOXKS5tiEu0nKJ79X7-weSbEwI_dM/s600/Copy%20of%20H.png",
+    "email": "mailto:gauravsar27089@gmail.com",
+    "founder": {
+      "@type": "Person",
+      "name": "Gaurav Balasaheb Sarode",
+      "url": "https://gauravsar27089-create.github.io/"
+    },
+    "sameAs": [
+      "https://github.com/hyperdigitracy",
+      "https://www.linkedin.com/company/hyperdigitracy",
+      "https://seva-alert.blogspot.com/"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --space-indigo: #22223bff;
+      --dusty-grape: #4a4e69ff;
+      --lilac-ash: #9a8c98ff;
+      --almond-silk: #c9ada7ff;
+      --parchment: #f2e9e4ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--space-indigo);
+      color: var(--parchment);
+      min-height: 100vh;
+      line-height: 1.6;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Subtle ambient background glow */
+    .bg-orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0.35;
+      pointer-events: none;
+      z-index: 0;
+      animation: drift 16s ease-in-out infinite alternate;
+    }
+
+    .orb-1 {
+      width: 420px;
+      height: 420px;
+      background: var(--dusty-grape);
+      top: -120px;
+      left: -100px;
+    }
+
+    .orb-2 {
+      width: 360px;
+      height: 360px;
+      background: var(--almond-silk);
+      opacity: 0.16;
+      bottom: -100px;
+      right: -80px;
+      animation-delay: -6s;
+    }
+
+    @keyframes drift {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(35px, 28px) scale(1.08); }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes floatLogo {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem 3rem;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      margin-bottom: 4rem;
+      animation: fadeUp 0.7s ease-out both;
+    }
+
+    .logo-wrap {
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 1.5rem;
+      border-radius: 22px;
+      padding: 10px;
+      background: rgba(74, 78, 105, 0.35);
+      border: 1px solid rgba(201, 173, 167, 0.28);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: floatLogo 5s ease-in-out infinite;
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 14px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--almond-silk);
+      background: rgba(74, 78, 105, 0.4);
+      border: 1px solid rgba(154, 140, 152, 0.3);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      margin-bottom: 1.1rem;
+    }
+
+    .badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--almond-silk);
+      box-shadow: 0 0 10px var(--almond-silk);
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--parchment);
+      margin-bottom: 0.9rem;
+    }
+
+    .subtitle {
+      max-width: 600px;
+      margin: 0 auto 2rem;
+      font-size: 1.05rem;
+      color: var(--almond-silk);
+      font-weight: 400;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.4rem;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.22s ease, background-color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .btn-primary {
+      background: var(--parchment);
+      color: var(--space-indigo);
+      box-shadow: 0 6px 20px rgba(242, 233, 228, 0.14);
+    }
+
+    .btn-primary:hover {
+      background: var(--almond-silk);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: rgba(74, 78, 105, 0.35);
+      color: var(--parchment);
+      border: 1px solid rgba(154, 140, 152, 0.38);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(74, 78, 105, 0.65);
+      border-color: var(--almond-silk);
+      transform: translateY(-2px);
+    }
+
+    /* Section Header */
+    .section-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--lilac-ash);
+      margin-bottom: 1.25rem;
+      animation: fadeUp 0.7s ease-out 0.15s both;
+    }
+
+    /* Cards Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .card {
+      background: rgba(74, 78, 105, 0.26);
+      border: 1px solid rgba(154, 140, 152, 0.24);
+      border-radius: 18px;
+      padding: 1.75rem;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: transform 0.28s ease, border-color 0.28s ease, background-color 0.28s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      animation: fadeUp 0.7s ease-out both;
+    }
+
+    .card:nth-child(1) { animation-delay: 0.22s; }
+    .card:nth-child(2) { animation-delay: 0.34s; }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(201, 173, 167, 0.55);
+      background: rgba(74, 78, 105, 0.42);
+    }
+
+    .card-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--almond-silk);
+      margin-bottom: 0.6rem;
+    }
+
+    .card h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--parchment);
+      margin-bottom: 0.65rem;
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: rgba(242, 233, 228, 0.8);
+      margin-bottom: 1.4rem;
+    }
+
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .text-link {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--almond-silk);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      transition: color 0.2s ease, gap 0.2s ease;
+    }
+
+    .text-link:hover {
+      color: var(--parchment);
+      gap: 0.5rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid rgba(154, 140, 152, 0.22);
+      padding-top: 1.8rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.86rem;
+      color: var(--lilac-ash);
+      animation: fadeUp 0.7s ease-out 0.45s both;
+    }
+
+    footer a {
+      color: var(--almond-silk);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    footer a:hover {
+      color: var(--parchment);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    @media (max-width: 600px) {
+      .container { padding-top: 3rem; }
+      footer { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <main class="container">
+    <header class="hero">
+      <div class="logo-wrap">
+        <img
+          src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjc261eZw8WU2yvdyf4pITLxMq64YG_t2b4qd5gNh6TH1r6i7c5K20tJIszVqP0MUA8h5oy5734yjKA-iuYyubvmJ-aiNImS0n6sah4OZx9-CumX27LYFLqKWYK-Gl4w_GJVIHlSA5Od_M4VW4C5ExZETVvtE_223eOXKS5tiEu0nKJ79X7-weSbEwI_dM/s600/Copy%20of%20H.png"
+          alt="Hyperdigitracy Logo"
+        />
+      </div>
+      <div class="badge">
+        <span class="badge-dot"></span>
+        Official Organization Portal
+      </div>
+      <h1>Hyperdigitracy</h1>
+      <p class="subtitle">
+        Building practical desktop AI systems and accessible digital public services — engineered in Maharashtra, India.
+      </p>
+      <div class="actions">
+        <a href="#initiatives" class="btn btn-primary">Explore Initiatives</a>
+        <a href="https://gauravsar27089-create.github.io/" class="btn btn-secondary">Founder Profile</a>
+      </div>
+    </header>
+
+    <section id="initiatives">
+      <div class="section-label">Core Initiatives</div>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <div class="card-tag">Desktop AI Agent</div>
+            <h2>Swamiraj AI</h2>
+            <p>
+              A hybrid local-and-cloud Windows 11 desktop AI assistant engineered with Python, PySide6, Ollama, and the Gemini Live API for real-time voice and OS-level task execution.
+            </p>
+          </div>
+          <div class="card-links">
+            <a href="https://youtu.be/JVERQe4rulM" target="_blank" rel="noopener noreferrer" class="text-link">
+              Watch Demo &rarr;
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-tag">Public Portal &amp; Alerts</div>
+            <h2>Digital Seva Services</h2>
+            <p>
+              Fast, reliable Marathi government recruitment updates, official notification PDFs, and citizen form-filling guidance serving Maharashtra and Central exam aspirants.
+            </p>
+          </div>
+          <div class="card-links">
+            <a href="https://seva-alert.blogspot.com/" target="_blank" rel="noopener noreferrer" class="text-link">
+              Visit Seva Alert &rarr;
+            </a>
+            <a href="https://wa.me/918788537856" target="_blank" rel="noopener noreferrer" class="text-link">
+              WhatsApp &rarr;
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        &copy; 2026 Hyperdigitracy &middot; Founded by
+        <a href="https://gauravsar27089-create.github.io/">Gaurav Balasaheb Sarode</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/hyperdigitracy" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/company/hyperdigitracy" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:gauravsar27089@gmail.com">Contact</a>
+      </div>
+    </footer>
+  </main>
+</body>
 </html>
